@@ -13,3 +13,5 @@ C:\Compu para toda la vida\AllCodePrograming\CMasMas\Games\sfml> make
 ## Bibliografía
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Página: qastack. Link: [https://cutt.ly/MDvobOH](https://cutt.ly/MDvobOH)
+
+[Video para instalar make con mingw en Windows](https://www.youtube.com/watch?v=a3ejgWLqelQ)
